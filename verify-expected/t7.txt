@@ -1,0 +1,6 @@
+{'arm': 'R1_signed', 'rank': 12, 'code_distance': 9, 'weight_nine_reps': 182, 'singles': 378, 'two_sites': 59535, 'aliases': 3780, 'wrong_3': 487620, 'wrong_4': 345870, 'flips': 798720, 'parity_requests': 203, 'zero_needs_parity': False, 'single_bit_alias_from_zero': 0, 'five_sites': 13, 'six_sites': 0, 'ion_appearances': 208, 'tree_edges': 52}
+R1_signed: my recount two-well errors 59535, look-alike of a one-well error 3780
+{'arm': 'submitted', 'rank': 12, 'code_distance': 9, 'weight_nine_reps': 196, 'singles': 378, 'two_sites': 59535, 'aliases': 3780, 'wrong_3': 487620, 'wrong_4': 345870, 'flips': 798720, 'parity_requests': 242, 'zero_needs_parity': True, 'single_bit_alias_from_zero': 7, 'five_sites': 13, 'six_sites': 0, 'ion_appearances': 254, 'tree_edges': 52}
+submitted: my recount two-well errors 59535, look-alike of a one-well error 3780
+syndromes 574 574 | residual labels [6, 2, 1, 0, 0, 0] | residual syndrome 0 | residual in stabiliser group False | wells touched 3 | ion weight 12
+574 is a one-well syndrome: False

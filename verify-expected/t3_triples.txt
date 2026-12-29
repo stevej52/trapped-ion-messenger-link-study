@@ -1,0 +1,10 @@
+outer stabiliser group size 4096
+single-well syndromes 378  with two bits set 20
+52 ten N=169  singles H/C/D/S 151 / 4 / 12 / 2 | doubles (14196) 13332 / 250 / 570 / 44 | pre-existing+one (63882) 57686 / 252 / 5596 / 348
+56     N=177  singles H/C/D/S 173 / 4 / 0 / 0 | doubles (15576) 14510 / 274 / 716 / 76 | pre-existing+one (66906) 65284 / 248 / 1102 / 272
+60     N=185  singles H/C/D/S 185 / 0 / 0 / 0 | doubles (17020) 15982 / 274 / 696 / 68 | pre-existing+one (69930) 68828 / 0 / 1102 / 0
+52 ten through-two at p=0.1%: S = 1727.795 per million, H = 13.89183 %
+56     through-two at p=0.1%: S = 63.793 per million, H = 15.72476 %
+60     through-two at p=0.1%: S = 56.623 per million, H = 16.72020 %
+60 triples (1038220): {'H': 1008572, 'D': 28690, 'S': 440, 'C': 518}
+60 through-three at p=0.1%: S = 56.990 per million

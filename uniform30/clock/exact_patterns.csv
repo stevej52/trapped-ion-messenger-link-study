@@ -1,0 +1,7 @@
+sequence,physical_read_flips,held,clean,residual_syndrome,logical
+original,0,0,1,0,0
+original,1,151,4,12,2
+original,2,13332,250,570,44
+candidate,0,0,1,0,0
+candidate,1,153,6,8,2
+candidate,2,13370,248,542,36

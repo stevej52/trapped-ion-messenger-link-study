@@ -1,0 +1,7 @@
+sequence,correct_pin,patterns,held,clean,residual_syndrome,logical
+original,0,63882,57686,252,5596,348
+original,1,63882,58726,248,4784,124
+protected,0,66906,65284,248,1102,272
+protected,1,66906,66286,248,248,124
+extended,0,69930,68828,0,1102,0
+extended,1,69930,69682,0,248,0

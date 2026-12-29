@@ -1,0 +1,90 @@
+{
+  "stabilizers": [
+    "XXXXXXXX",
+    "ZZZZZZZZ",
+    "IXIXYZYZ",
+    "IXZYIXZY",
+    "IYXZXZIY"
+  ],
+  "Xbars": [
+    "XXIIIZIZ",
+    "XIXZIIZI",
+    "XIIZXZII"
+  ],
+  "Zbars": [
+    "IZIZIZIZ",
+    "IIZZIIZZ",
+    "IIIIZZZZ"
+  ],
+  "inner_minimum_weight_histogram": {
+    "4": 35,
+    "3": 28
+  },
+  "inner_weights": [
+    8,
+    8,
+    6,
+    6,
+    6
+  ],
+  "alternative_supports_ignoring_sign": [
+    "ZYZYXIXI",
+    "YZYZIXIX",
+    "YZXIYZXI",
+    "YIZXZXYI",
+    "IYYIZXXZ"
+  ],
+  "outer_X": [
+    37449,
+    74898,
+    149796,
+    181896,
+    48400,
+    93920
+  ],
+  "outer_Z": [
+    223506,
+    259245,
+    113526,
+    179344,
+    204648,
+    247728
+  ],
+  "outer_W": [
+    4,
+    4,
+    2,
+    2,
+    6,
+    6
+  ],
+  "outer_logical_qubits": 6,
+  "three_symbol_logical_representatives": {
+    "12": 322,
+    "10": 378,
+    "11": 378,
+    "9": 182
+  },
+  "weight_nine_witness": {
+    "wells": [
+      0,
+      1,
+      2
+    ],
+    "logical_X_bits": [
+      1,
+      7,
+      7
+    ],
+    "logical_Z_bits": [
+      5,
+      4,
+      1
+    ],
+    "physical": [
+      "YXZIIIII",
+      "ZYIIIIXI",
+      "IIXIZYII"
+    ]
+  }
+}

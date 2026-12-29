@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite this record."
+title: "A messenger-ion link between two stationary ion wells: a simulation study and where it breaks"
+type: software
+authors:
+  - family-names: Johnson
+    given-names: Steven Joseph
+version: "1.0"
+date-released: "2026-12-29"
+license: CC-BY-4.0
+repository-code: "https://github.com/stevej52/trapped-ion-messenger-link-study"
+abstract: "A simulation study of one link in a proposed trapped-ion memory: two stationary wells of 13 calcium-40 ions joined by a messenger ion. It reports where the link fails, with the number that decides each failure: the trap stability of the messenger route, a 60.22 um stand-off at which the ion-ion exchange is too slow for a gate, the surface field noise an 80 us gate at 30 um would need, exact counts of silent logical errors from wrong messenger readings (found only by two-fault tests), and an outer-code counterexample in which a confident pair repair leaves a logical error. Simulation only; nothing was built or measured; no specialist has read it. Programs and data are included, with a verify step."
+keywords:
+  - trapped ions
+  - quantum error correction
+  - QCCD
+  - ion shuttling
+  - surface trap noise
+  - negative results

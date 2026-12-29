@@ -1,0 +1,15 @@
+schedule,case,held,correct,detectable,silent
+original,single,151,4,12,2
+original,double,13332,250,570,44
+original,dirty,57686,252,5596,348
+original,pinned,58726,248,4784,124
+candidate,single,153,6,8,2
+candidate,double,13370,248,542,36
+protected,single,173,4,0,0
+protected,double,14510,274,716,76
+protected,dirty,65284,248,1102,272
+protected,pinned,66286,248,248,124
+extended,single,185,0,0,0
+extended,double,15982,274,696,68
+extended,dirty,68828,0,1102,0
+extended,pinned,69682,0,248,0

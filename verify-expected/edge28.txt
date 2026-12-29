@@ -1,0 +1,7 @@
+Submitted generator matches all 13 rows
+R1 9 waves | edge loads [9, 9, 8, 8, 9, 9] | max helpers 5 | max simultaneous boundary gates in a well 2
+R1 10 waves | edge loads [9, 9, 8, 8, 9, 9] | max helpers 5 | max simultaneous boundary gates in a well 2
+Rev2 9 waves | edge loads [9, 9, 9, 9, 8, 8] | max helpers 5 | max simultaneous boundary gates in a well 2
+Rev2 10 waves | edge loads [9, 9, 9, 9, 8, 8] | max helpers 5 | max simultaneous boundary gates in a well 2
+Quadrature OK
+CPU, original source, row and schedule checks, archived counts and motion checks passed.

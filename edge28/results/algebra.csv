@@ -1,0 +1,3 @@
+arm,rank,code_distance,weight_nine_reps,singles,two_sites,aliases,wrong_3,wrong_4,flips,parity_requests,zero_needs_parity,single_bit_alias_from_zero,five_sites,six_sites,ion_appearances,tree_edges,even_clean_spoofs,stabilizers_shared_with_R1_including_identity
+submitted,12,9,196,378,59535,3780,487620,345870,798720,242,True,7,13,0,254,52,38,2
+R1_signed,12,9,182,378,59535,3780,487620,345870,798720,203,False,0,13,0,208,52,20,4096

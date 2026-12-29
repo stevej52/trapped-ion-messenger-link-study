@@ -1,0 +1,3 @@
+quadrature phase 0.7853981699304298 {'proxy': np.float64(5.463868266852937e-06), 'avg_error': np.float64(4.3710707328337156e-06), 'theta': np.float64(0.7853981633974482), 'peak_kHz': np.float64(124.457026421481), 'max_alpha': np.float64(0.0014195788924184684)}
+Initial gradient maxima N [np.float64(1.8619386143107974e-17), np.float64(1.8496417436869886e-17)] max acceleration residual 280.02868010117106
+Source, reference calculations, archived GPU minima, paths, pulse, heating and scheduling checks passed.

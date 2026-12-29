@@ -1,0 +1,9 @@
+variant,gate_us,skew_us,near_per_side_us,gate_conflicts,near_conflicts,cycle_us,margin_us,spare_35us_slots,wells_max_contacts,events,incompatible_with_fixed_end_helpers,added_time_per_leg_us,extra_buffer,charged_us,remaining_us
+protected,80,160,40,0,0,20881,1119,31,20,112,71,0,0,20881,1119
+protected,80,165,40,0,0,20896,1104,31,20,112,71,0,5,20896,1104
+protected,80,160,40,0,0,20881,1119,31,20,112,71,15,0,21181,819
+protected,80,165,40,0,0,20896,1104,31,20,112,71,15,5,21196,804
+extended,80,160,40,0,0,21626,374,10,22,120,74,0,0,21626,374
+extended,80,165,40,0,0,21641,359,10,22,120,74,0,5,21641,359
+extended,80,160,40,0,0,21626,374,10,22,120,74,15,0,21956,44
+extended,80,165,40,0,0,21641,359,10,22,120,74,15,5,21971,29

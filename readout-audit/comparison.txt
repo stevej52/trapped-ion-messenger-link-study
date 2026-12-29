@@ -1,0 +1,9 @@
+Confirmed 13 rows, paths and signs. Historical order (13, 4, 12, 8, 10, 3, 7, 11, 1, 5, 2, 6, 9).
+original matched all 169 reading labels, observations, flags or final syndromes and scores, weight 0/1/2 totals and 4 archived probability points.
+Unpinned and pinned inputs agree. Unpinned silent by row {'1': 292, '2': 56}. Next-cycle and ambiguous-record counts agree.
+candidate matched all 169 reading labels, observations, flags or final syndromes and scores, weight 0/1/2 totals and 4 archived probability points.
+protected matched all 177 reading labels, observations, flags or final syndromes and scores, weight 0/1/2 totals and 4 archived probability points.
+Unpinned and pinned inputs agree. Unpinned silent by row {'13': 272}. Next-cycle and ambiguous-record counts agree.
+extended matched all 185 reading labels, observations, flags or final syndromes and scores, weight 0/1/2 totals and 4 archived probability points.
+Unpinned and pinned inputs agree. Unpinned silent by row {}. Next-cycle and ambiguous-record counts agree.
+Verified logical_case.csv including syndrome 226, raw and adjusted strings, delta, repair and anticommuting witness.

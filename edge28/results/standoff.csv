@@ -1,0 +1,2 @@
+s_start_um,s_end_um,peak_pad_V,peak_cmd_V,peak_pad_discrepancy_uV,peak_resistor_uW,integrated_resistor_nJ,min_MHz,max_core_shift_nm,max_Ez_external_Vm,min_gap_um,peak_msg_offset_um
+35.0,300.0,2.0371226703092074,2.038642824242452,113.02921438739733,6.822091050267556,0.214176728486966,0.9989820755382085,110.5791478847209,5.305903488381915,60.22135261743597,0.16458097113041958

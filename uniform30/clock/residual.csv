@@ -1,0 +1,4 @@
+plan,n,veto_words,veto_zero,held_first,correct_first,silent_first,correct_next,held_next,unrecognized,silent_next
+original,63882,359,2,57686,252,348,2148,1184,1548,716
+protected,66906,93,2,65284,248,272,0,154,948,0
+extended,69930,0,0,68828,0,0,0,154,948,0
