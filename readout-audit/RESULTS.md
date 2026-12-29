@@ -244,7 +244,7 @@ Of the single faulty-gate Pauli placements, 12 of 4,680 are silent in the 52-pai
 - No well pin or warning enters Jobs C–F. Exactly two set checks force a hold. Changing that decision or the order changes the count. Holds have no modeled retry cost. Detectable residuals remain releases and are not automatically repaired in a later cycle.
 - Gate errors are included only in Job G. Noise correlations, leakage, movement, imperfect preparation, lifetime and faults inside the local measurement circuits are outside this audit. All rates are examples.
 
-[Commands and input paths](RUN.md) • [Case files](E/E.md) • Private local audit, 26 December 2026
+Audit of 26 December 2026. (Release copy: the links to its command and case files are removed here, because those files carry private folder paths and are not released.)
 
 ## Appendix • literal Taylor values for Job F
 

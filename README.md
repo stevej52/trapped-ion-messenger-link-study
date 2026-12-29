@@ -73,7 +73,11 @@ height 50 µm and a 1 MHz axial frequency in the wells; the second used a unifor
 Background (re-read for this release, not rerun; the report is not part of this release): an earlier simulation in
 the same project, a report of 22 December 2026 on a linked six-block memory, compared it with two plain blocks, with
 the cost of the transfers charged (1,000 ticks, 6,000 jobs per design, 0.10% two-qubit noise). Two independent blocks
-returned the full 12-qubit payload in 77.20% of the jobs and the linked arrangement in 30.35%. That result stopped the
+returned the full 12-qubit payload in 77.20% of the jobs (4,632 of 6,000) and the linked arrangement in 30.35%
+(1,821). But the two plain blocks also returned a wrong payload without warning in 1,103 of 6,000 jobs (18.4%),
+against 11 (0.18%) for the linked arrangement, which mostly failed by holding (4,168 unresolved; the report notes that
+its unresolved count overstates the warnings a real controller would have). Each job began with an error in each input
+block; data per tick, two-qubit gates and readout each had 0.10% independent error. That result stopped the
 project from adding more linked blocks and led it to look closely at the link itself, which is the subject of this
 note.
 
@@ -348,7 +352,8 @@ at kHz rates [13, 14, 15]. Our 817 Hz at 60 µm (Section 4.1) is of the same kin
 
 **Wrong readings in distributed checks.** That faults on links between modules act as readout errors and combine into
 hook errors is shown by Schmidt et al. [16]; that readout errors on pairwise measurements are equivalent to two data
-errors, and that single-fault tests are not enough, by Grans-Samuelsson et al. [17] (their Section II). Flags for
+errors, so that a code correcting every single data error can still fail on a single readout fault, by
+Grans-Samuelsson et al. [17] (their Section II). Flags for
 faults that spread [18], checks through very noisy networks [19], distributed ion-trap error correction with
 verification pairs [20], Bell-measurement lattice surgery that keeps hook errors away from logical operators [21], and
 counting of fault paths [22] are all published. The mechanism of Section 4.3 is therefore known in general.
@@ -425,6 +430,9 @@ Fingerprints of every file are in [SHA256SUMS.txt](SHA256SUMS.txt).
 - `independent-checks/t3_third_way.py`: one line is corrected (`cnt[k]['S']` to `cnt['S']` in the summary line of
   the optional `--triples` mode, which stopped with an error after printing its counts). The counts it prints are
   unchanged.
+- `readout-audit/RESULTS.md`: its last text line (before the appendix) linked to two files that are not released,
+  because they carry private folder paths, and labelled the audit as unpublished, as it then was. In the release
+  copy that line is replaced by a dated note saying the links were removed. Nothing else in the file is changed.
 
 **Left out, and why:**
 - `spec.md` in both studies: the specifications handed to the studies; they carry uncorrected figures.
@@ -432,9 +440,9 @@ Fingerprints of every file are in [SHA256SUMS.txt](SHA256SUMS.txt).
   their metadata carries a private author line.
 - `Archive.zip` of the first study: a zipped duplicate of the loose files, with 72 of its 147 entries Mac bookkeeping
   files.
-- The programs of the readout audit (17 files) and nine more of its files that carry private folder paths: every one
-  of its programs reads the audit's work order (not released) or imports a program that does, so none can be rerun
-  from this release. Its tables and reports are released; the independent counter in `independent-checks/` reruns the
+- All 24 programs of the readout audit and four of its text files (`RUN.md`, `E/E.md`, `gate.md.in`,
+  `report.md.in`): 28 files, 11 of them with private folder paths. Every one of its programs reads the audit's work
+  order (not released) or imports a program that does, so none can be rerun from this release. Its tables and reports are released; the independent counter in `independent-checks/` reruns the
   counts.
 - The six-block study of Section 2, the 26 December audit reports quoted as "re-read", and all work orders, prompts and
   chat records.
@@ -469,7 +477,7 @@ and the pass rests on the studies' own checks.
 **Only re-read for this release:** the 3,731 wrong releases (two-GPU extension); the 70,110 withheld results and the
 correct-per-hour figures (read from `edge28/results/variants.csv`); the four gate errors of Section 4.2 (read from
 `uniform30/results/all_positions.csv`, which the verifier fingerprints); the gate-fault run (109 per million, 25.95%);
-the 37,895 orders; the 3.40 per million at 50% warning coverage; the 77.20% and 30.35% of Section 2; the 74 of 120
+the 37,895 orders; the 3.40 per million at 50% warning coverage; the 77.20% and 30.35%, 1,103 and 11 wrong, and 4,168 unresolved of Section 2; the 74 of 120
 contacts (recounted by hand from the contact table).
 
 ## References
