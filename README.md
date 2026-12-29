@@ -273,9 +273,11 @@ The decoder study uses the typed-in rates of Section 3.1. Its counts are sampled
   for this release), **2,211** when two-pin cases are held, and **89** with an extra hold on apparent one-well
   corrections that rest on exactly two set bits.
 - For the signed check set: **1,208** and **76**.
-- The holds trade wrong answers for withheld good ones: the extra hold withholds **70,110** good results per 67,108,864
-  attempts. Counted as correct results per hour (each hold assumed to cost one 20 ms slot and then end), the two-pin
-  hold alone gives 176,911; the extra hold gives 176,723.0 and a one-bit repeat 176,723.3, essentially the same.
+- The holds trade wrong answers for withheld good ones: for the signed set the extra hold withholds **70,110** good
+  results per 67,108,864 attempts (65,957,227 against 65,887,117). Counted as correct results per hour (each hold
+  assumed to cost one 20 ms slot and then end), the two-pin hold alone gives 176,911.1; the extra hold gives 176,723.0
+  and a one-bit repeat 176,723.3, essentially the same (rows `as_proposed`, `stop_low_weight` and `one_bit_fresh` of
+  `edge28/results/variants.csv`). For the submitted set the same three figures are 176,911.1, 176,555.5 and 176,556.4.
 
 **The retired headline.** Earlier summaries quoted "1.13 silent errors per million". That figure is the sampled count
 76 of 67,108,864 above, in the typed-in model at 0.1% error per check bit. It should not be read as a hardware rate:
@@ -294,7 +296,7 @@ These rules are good practice in the field (Section 7). Each is tied here to a f
 
 | Rule | What this study shows |
 |---|---|
-| Count correct, usable results per hour, not error alone | The extra hold cuts wrong releases from 1,208 to 76 but withholds 70,110 good results per 67,108,864; correct results per hour fall from 176,911 (two-pin hold alone) to 176,723, the same as a one-bit repeat |
+| Count correct, usable results per hour, not error alone | For the signed set, the extra hold cuts wrong releases from 1,208 to 76 but withholds 70,110 good results per 67,108,864; correct results per hour fall from 176,911 (two-pin hold alone) to 176,723, the same as a one-bit repeat |
 | Report error per attempt *and* per release | 103.867 per million attempts is 135.777 per million releases, with 23.50% held |
 | Report holds and detectable releases next to silent errors | About 57 silent per million (60 pairs, 0.1%) comes with 16.7% to 16.8% holds and about 580 to 605 per million detectable releases |
 | Give the comparison the same resources and the same noise | Not exercised by a comparison in this study; the hold and the repeat of Section 4.6 are compared at a stated cost per attempt (one slot per hold, one extra slot per repeat) |
