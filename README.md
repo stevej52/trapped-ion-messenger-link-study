@@ -458,8 +458,13 @@ replay of the decoder records with the two-pin hold, the 89 and 76 wrong release
 patterns, 20.039 µm, 2.845 V, 0.0159 to 0.0161 quanta, 1 of 13 and 0 of 13 partners, the 21,956 µs clock row); the
 decoder-rate audit (1.149 and 103.867 per million, 135.777 per million releases, 23.50% held); all readout-fault
 counts and rates of Section 4.3 through two readings, and with `--triples` the 440 of 1,038,220 and 56.99 per million;
-and all outer-code counts of Section 4.5. With `--rebuild`, both studies' simulations are regenerated and compared
-(60.221 µm, 817.28 Hz, the gate errors and the noise limits of Section 4.2).
+and all outer-code counts of Section 4.5. With `--rebuild`, both studies' simulations are regenerated and each
+study's own `verify.py --rebuild` checks the results against the archive (60.221 µm, 817.28 Hz, the gate errors and
+the noise limits of Section 4.2); this passed on 29 December 2026 in about nine minutes. After that,
+`verify_release.py` also prints a rough comparison of every rebuilt CSV file with the released one: 26 and 40 files
+came back byte-identical. Its "largest relative change" figure is crude: it divides by values that can be near zero,
+and it calls files with changed layout or text "not comparable". Those lines were not looked into for this release,
+and the pass rests on the studies' own checks.
 
 **Only re-read for this release:** the 3,731 wrong releases (two-GPU extension); the 70,110 withheld results and the
 correct-per-hour figures (read from `edge28/results/variants.csv`); the four gate errors of Section 4.2 (read from
